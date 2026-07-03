@@ -1,0 +1,1 @@
+mycli -h 10.60.24.30 -P 9030 -u poc_ai_info -p 002385
